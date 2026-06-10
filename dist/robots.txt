@@ -1,0 +1,4 @@
+# Toytsuky - TCG Premium Colombia
+User-agent: *
+Allow: /
+Sitemap: https://toytsuky.com/sitemap.xml
